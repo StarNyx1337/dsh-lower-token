@@ -1,0 +1,19 @@
+{
+  "name": "dsh-lower-token",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "一个省token的DSH插件",
+  "author": "StarNyx1337",
+  "icon": "./icon.jpg",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.jpg"
+  },
+  "files": ["cordis.patch.yml", "locale/*.json", "icon.jpg"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
